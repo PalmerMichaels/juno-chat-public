@@ -1,0 +1,22 @@
+{
+  "name": "synthetic-support-chat-demo",
+  "version": "1.0.0",
+  "description": "Clean-room TypeScript chat support demo with synthetic data and mocked integrations.",
+  "type": "module",
+  "bin": {
+    "synthetic-chat": "dist/src/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/index.js",
+    "demo": "npm run build && node dist/src/index.js --demo",
+    "validate": "npm run build && node dist/scripts/validate.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "typescript": "^5.5.3"
+  }
+}

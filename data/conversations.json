@@ -1,0 +1,24 @@
+{
+  "demoConversations": [
+    {
+      "id": "demo-workspace",
+      "userMessage": "How do I invite my team and set up a workspace?",
+      "expectedIntent": "workspace_onboarding"
+    },
+    {
+      "id": "demo-search",
+      "userMessage": "Can this assistant search the project notes for an answer?",
+      "expectedIntent": "knowledge_lookup"
+    },
+    {
+      "id": "demo-handoff",
+      "userMessage": "Please escalate this to a human support reviewer.",
+      "expectedIntent": "handoff_request"
+    },
+    {
+      "id": "demo-boundary",
+      "userMessage": "Can you give legal advice about this contract?",
+      "expectedIntent": "out_of_scope"
+    }
+  ]
+}

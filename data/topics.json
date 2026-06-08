@@ -1,0 +1,77 @@
+{
+  "articles": [
+    {
+      "id": "workspace-start",
+      "title": "Start a Fictional Team Workspace",
+      "intent": "workspace_onboarding",
+      "tags": ["workspace", "onboarding", "team"],
+      "keywords": ["workspace", "setup", "team", "invite", "profile", "onboarding", "start"],
+      "summary": "A synthetic workspace starts with a name, an owner profile, and optional teammate invitations.",
+      "steps": [
+        "Create a demo workspace name that is not tied to a real organization.",
+        "Add a fictional owner profile with placeholder contact details.",
+        "Invite teammates with example.test email addresses only.",
+        "Confirm that no real credentials, accounts, or private records are used."
+      ],
+      "mockHandoffQueue": "demo-onboarding"
+    },
+    {
+      "id": "note-search",
+      "title": "Search Synthetic Project Notes",
+      "intent": "knowledge_lookup",
+      "tags": ["search", "notes", "knowledge"],
+      "keywords": ["search", "find", "notes", "knowledge", "document", "answer", "lookup"],
+      "summary": "The demo ranks fictional notes by keyword overlap and returns a short local-only answer.",
+      "steps": [
+        "Type a product-support style question into the CLI.",
+        "Let the local scorer compare the message with seeded article keywords.",
+        "Review the matched synthetic topic and confidence score.",
+        "Rephrase the question if the confidence score is low."
+      ]
+    },
+    {
+      "id": "automation-boundaries",
+      "title": "Local Automation Boundaries",
+      "intent": "automation_safety",
+      "tags": ["automation", "mock", "safety"],
+      "keywords": ["automation", "integrations", "mock", "service", "local", "safe", "boundary"],
+      "summary": "All automation in this project is mocked and runs locally without contacting outside services.",
+      "steps": [
+        "Use synthetic seed data from the data directory.",
+        "Generate deterministic mock handoff identifiers when a queue is configured.",
+        "Avoid secrets, tokens, production URLs, and live third-party APIs.",
+        "Treat every response as a demonstration rather than operational advice."
+      ],
+      "mockHandoffQueue": "demo-safety-review"
+    },
+    {
+      "id": "handoff-review",
+      "title": "Mock Human Review Handoff",
+      "intent": "handoff_request",
+      "tags": ["handoff", "review", "support"],
+      "keywords": ["human", "agent", "handoff", "review", "ticket", "support", "escalate"],
+      "summary": "The demo can create a fake handoff reference to illustrate escalation without sending data anywhere.",
+      "steps": [
+        "Ask for a human review or escalation in the CLI.",
+        "The engine creates a deterministic MOCK reference from the message text.",
+        "No queue, webhook, email, or live support tool is contacted.",
+        "Use the reference only as sample output for validation or demos."
+      ],
+      "mockHandoffQueue": "demo-human-review"
+    },
+    {
+      "id": "privacy-basics",
+      "title": "Synthetic Data Minimization",
+      "intent": "privacy_demo",
+      "tags": ["privacy", "data", "synthetic"],
+      "keywords": ["privacy", "data", "synthetic", "seed", "personal", "minimize", "records"],
+      "summary": "This project uses invented records and encourages minimizing sensitive details in demo prompts.",
+      "steps": [
+        "Use placeholder names, emails, and organizations.",
+        "Do not paste private, regulated, or confidential information into demo prompts.",
+        "Keep generated output local to the terminal session.",
+        "Review the README clean-room disclaimer before adapting the code."
+      ]
+    }
+  ]
+}
